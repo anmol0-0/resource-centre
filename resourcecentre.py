@@ -67,9 +67,7 @@ def go():
     choice = menu()
     while choice != 0:
         if choice == 1:
-            print("\n==============================================")
             print("Add an item")
-            print("==============================================")
             items, label = select_category()
             if items is not None:
                 tag = input("Enter asset tag > ").strip()
@@ -78,17 +76,13 @@ def go():
                 print(f"{label} added.")
 
         elif choice == 2:
-            print("\n==============================================")
             print("Display available items")
-            print("==============================================")
             for item in cameras + laptops:
                 if item[2] == "Yes":
                     print(f"{item[0]} - {item[1]}")
 
         elif choice == 3:
-            print("\n==============================================")
             print("Loan an item")
-            print("==============================================")
             items, label = select_category()
             if items is not None:
                 for item in items:
@@ -108,9 +102,7 @@ def go():
                     print("Asset tag not found or item is already loaned out.")
 
         elif choice == 4:
-            print("\n==============================================")
             print("Return an item")
-            print("==============================================")
             items, label = select_category()
             if items is not None:
                 tag = input("Enter asset tag > ").strip()
