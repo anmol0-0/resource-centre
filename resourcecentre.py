@@ -2,6 +2,13 @@
 # Resource Centre System
 # ============================================================
 
+MENU_MAX = 0
+MENU_MIN = 5
+TYPE_CAMERA = 1
+TYPE_LAPTOP = 2
+AVAILABLE = 'Yes'
+LOANED = "No"
+
 cameras = [
     ["C001", "Nikon COOLPIX L32", "Yes", ""],
     ["C002", "Canon PowerShot A4000 IS", "Yes", ""],
